@@ -1,0 +1,10 @@
+{
+  "towns": 5173476,
+  "aliases": 11353802,
+  "detailShards": 1354,
+  "indexShards": 512,
+  "bytes": 242750105,
+  "prefixShards": 8192,
+  "shortShards": 512,
+  "indexVersion": 2
+}

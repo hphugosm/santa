@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /dispatch/
+Disallow: /audio/
+Disallow: /assets/cities/
+Disallow: /assets/images/asset-013
+Disallow: /places/

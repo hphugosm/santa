@@ -1,16 +1,22 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#05101e" />
-    <title>Operation: Silent Night · North Pole</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b0d10" />
+    <title>Santa Tracker · TIB</title>
     <link rel="icon" href="/tib.svg" />
-    <script type="module" crossorigin src="/assets/index-DHWx1m1k.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-ibIA7oaO.css">
+    <script type="module" crossorigin src="/assets/index-Ct3dpGv4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BFU3Cfo0.css">
   </head>
-  <body style="margin: 0; background: #05101e; color: white">
-    <div id="root"></div>
-    <noscript>Operation Silent Night · 24. 12. 2026 · 05:00 UTC · 06:00 SEČ</noscript>
+  <body style="margin: 0; background: #0b0d10; color: #dfe3e5">
+    <div id="root"><p style="padding: 24px; font-family: monospace">TIB / Locating Santa…</p></div>
+    <script>
+      window.addEventListener('error', function () {
+        if (!document.querySelector('#root > p')) return
+        document.getElementById('root').innerHTML =
+          '<p style="padding:24px">Signal lost. <a style="color:white" href="">Retry</a></p>'
+      })
+    </script>
   </body>
 </html>

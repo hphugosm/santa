@@ -1,0 +1,22 @@
+land-110m.json
+World Atlas 2.0.2 https://github.com/topojson/world-atlas
+Source geometry Natural Earth, 1:110m land, public domain.
+https://www.naturalearthdata.com/about/terms-of-use/
+World Atlas transformation code is ISC licensed. See WORLD-ATLAS-LICENSE.txt.
+Local copy provides offline geographic context for the fictional consumption map.
+
+night.webp
+Programově vykreslená kartografická vrstva z modelu reliéfu, hranic a sídel. Jas sídel je ilustrativní. Nejde o družicový snímek.
+Natural Earth, public domain
+https://naturalearth.s3.amazonaws.com/50m_raster/SR_50M.zip
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_populated_places_simple.geojson
+world-atlas 2.0.2, countries-10m.json
+https://github.com/topojson/world-atlas
+
+radar-v1/*.bin
+Místní radar. Data ze stejné sady Natural Earth SR_50M, world-atlas 2.0.2
+(countries-10m a countries-50m) a GeoNames cities500 (CC BY 4.0).
+https://download.geonames.org/export/dump/
+https://creativecommons.org/licenses/by/4.0/
+Výběr sídel, dělení na dlaždice a kartografické zpracování Tým Trampolín.
+Poloha světel vychází ze sídel, jas je ilustrativní. Hranice jsou generalizované.

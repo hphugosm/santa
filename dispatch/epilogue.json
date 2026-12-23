@@ -1,0 +1,33 @@
+{
+  "photo": "/assets/images/asset-013-finale-gift.webp",
+  "cs": {
+    "exhibit": {
+      "title": "Návštěva v centrále",
+      "tag": "Přísně vánoční",
+      "line": "Dveře zamčené. Dárek uvnitř. Vyšetřování pokračuje.",
+      "alt": "Vánoční dárek na prázdném stole ve zpravodajské centrále",
+      "clue": "Všichni hlídali Santu. Nikdo nehlídal vlastní komín."
+    },
+    "radio": {
+      "title": "Dárek pro centrálu",
+      "caption": "Poplach v centrále! Na stole je dárek. Dveře byly zamčené. A my jsme tvrdili, že neexistuje. Veselé Vánoce!"
+    },
+    "title": "Někdo byl přímo u nás!",
+    "text": "Naše hlídka hlídala dveře. Komín hlídal kdo?"
+  },
+  "en": {
+    "exhibit": {
+      "title": "A visitor at headquarters",
+      "tag": "Strictly Christmas",
+      "line": "Doors locked. Gift inside. Investigation ongoing.",
+      "alt": "A Christmas gift on an empty intelligence office desk",
+      "clue": "Everyone watched Santa. Nobody watched our own chimney."
+    },
+    "radio": {
+      "title": "A present for Control",
+      "caption": "Alert at headquarters! A present on the desk. The doors were locked. And we said he did not exist. Merry Christmas!"
+    },
+    "title": "Someone was inside headquarters!",
+    "text": "Our guards watched the door. Who was watching the chimney?"
+  }
+}
